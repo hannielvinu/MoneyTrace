@@ -1,0 +1,38 @@
+{
+  "run_id": "RAG_20261128T182948Z",
+  "date_utc": "2026-11-28T18:49:35.516388+00:00",
+  "command": "python -m evaluation.rag_eval --concurrency 3 --ablation",
+  "eval_set": "evaluation/rag_golden.jsonl",
+  "eval_set_size": 100,
+  "review_status": [
+    "draft"
+  ],
+  "corpus": {
+    "documents": 49,
+    "chunks": 1106
+  },
+  "embedding_model": "gemini-embedding-001",
+  "llm_provider": "gemini",
+  "guidance_model": "gemini-3.5-flash-lite",
+  "judge_model": "gemini-flash-lite-latest",
+  "recall_at_5": 0.65,
+  "recall_at_5_hits": 65,
+  "recall_at_5_by_language": {
+    "en": 0.66,
+    "ta": 0.52,
+    "hi": 0.76
+  },
+  "mean_retrieval_latency_ms": 11866.5,
+  "recall_at_5_without_query_translation": 0.64,
+  "fully_grounded_pct": 82.0,
+  "fully_grounded_count": 82,
+  "fully_grounded_definition": "independent eval judge (different model, claim-level rubric with supporting quotes) on the FINAL answer; every step must be supported",
+  "eval_judge_model": "nvidia/minimaxai/minimax-m3.1-flash",
+  "pipeline_self_check_grounded_pct": 83.0,
+  "draft_fully_grounded_pct": 63.0,
+  "answers_with_errors": 11,
+  "safe_fallback_count": 13,
+  "mean_final_steps": 3.27,
+  "mean_guidance_latency_ms": 55769.0,
+  "duration_s": 3785.1
+}

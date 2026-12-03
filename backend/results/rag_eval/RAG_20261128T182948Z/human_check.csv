@@ -1,0 +1,606 @@
+id,question,final_steps_with_citations,cited_passages,judge_fully_grounded,human_fully_grounded (1/0),human_notes
+q093,"व्हाट्सएप पर एक निवेश का लिंक आया है, कोई इन्फ्लुएंसर बता रहा है कि जल्दी पैसा डबल हो जाएगा। मैंने सोचा पहले ब्रोकर को SEBI रजिस्टर चेक करूं क्या? और कोई भी personal account में पैसा ट्रांसफर करना safe है क्या?",,,0,,
+q088,எனக்கு falsa KYC update செய்தி வந்தது. என்ன செய்ய வேண்டும்?,,,0,,
+q099,"எனது மோபைல் எண் பங்கரில் பதிவு இல்லை, எப்படி பதிவு செய்ய வேண்டும்?",,,0,,
+q020,"मैं एक डिजिटल लोन ऐप का इस्तेमाल कर रहा हूं, लेकिन ऐप ने मुझे यह नहीं बताया कि असल में लोन किस बैंक या NBFC ने दिया है। मुझे शिकायत करने का अधिकार है या नहीं?","1. आम जनता को चेतावनी दी जाती है कि वे ऐसे अनधिकृत डिजिटल ऋण देने वाले मंचों या मोबाइल ऐप के चक्कर में न आएं और ऑनलाइन या मोबाइल ऐप के माध्यम से ऋण देने वाली कंपनी या फर्म के पूर्ववृत्त (antecedents) को सत्यापित करें। ['rbi-8b80b369#0001']
+2. भोले-भाले उपभोक्ताओं को कभी भी केवाईसी (KYC) दस्तावेजों की प्रतियां अनधिकृत व्यक्तियों या प्लेटफॉर्मों को साझा नहीं करनी चाहिए। ['rbi-8b80b369#0001']
+3. किसी भी संदिग्ध ऋण ऐप की सूचना कानून प्रवर्तन एजेंसियों को दी जानी चाहिए, चाहे वह किसी भी ऐप स्टोर पर हो या एसएमएस या सोशल मीडिया लिंक के माध्यम से प्राप्त हुई हो। ['rbi-f41a357c#0122']
+4. ऑनलाइन वित्तीय धोखाधड़ी के पीड़ितों को तत्काल सहायता प्रदान करने और त्वरित रिपोर्टिंग की सुविधा के लिए एक समर्पित साइबर अपराध हेल्पलाइन नंबर 1930 उपलब्ध है। ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-8b80b369#0001] RBI Cautions against unauthorised Digital Lending Platforms/Mobile Apps: prey to growing number of unauthorised digital lending platforms/Mobile Apps on promises of getting loans in quick and hassle-free manner. These reports also refer to excessive rates of interest and additional hidden charges being demanded from borrowers; adoption of unacceptable and high-handed recovery methods; and misuse of agreements to access data on the mobile phones of the borrowers. Legitimate public lending activities can be undertaken by Banks, Non-Banking Financial Companies (NBFCs) registered with RBI and other entities who are regulated by the State Governments under statutory provisions, such as the money lending acts of the concerned states. Members of public are hereby cautioned not to fall prey to such unscrupulous activities and verify the antecedents of the company/ firm
+
+[rbi-f41a357c#0122] Financial Awareness Messages (FAME) booklet, RBI: r the app is
+associated/ has outsourcing arrangement with an RBI regulated bank/
+NBFC by logging onto their (bank/NBFC) website. Further, you should
+avoid downloading any apps received as links over SMS or social media
+channels.
+l Reporting of Suspicious Apps
+Any suspicious loan app, whether on any app store or received
+through SMS/ social media link should be reported to law
+enforcement agencies.
+l Understanding the financial impact of loan
+Before taking a digital loan, you must carefully assess the total cost
+of the loan in the form of Annual Percentage Rate and other related
+terms and conditions displayed in the Key Fact Statement.
+l Read loan related documents carefully
+Y ou should read various loan related documents like Key Fact
+Statement (KFS), sanction letter, privacy policies of l",1,,
+q034,"I invested money in a trading app after seeing it promoted on WhatsApp, but now I can't withdraw my money. What should I do?","1. Report any suspicious activity to cyber cell and the I4C helpline 1930 or through the National Cyber Crime Reporting Portal. ['sebi-f7196f25#0002', 'pressinf-0aa4344f#0009']
+2. Notify your bank immediately if someone has fraudulently withdrawn money from your bank account. ['rbi-106bf499#0000']
+3. Ensure your broker is SEBI-registered and verify on SEBI's official website. ['certin-00209aa3#0042']
+4. Use the official app or website of a registered broker for fund transfers and avoid transferring money to personal accounts. ['certin-00209aa3#0042']","[certin-00209aa3#0042] Digital Safety Compass Handbook (Safer Internet Day 2025): ital Safety
+The fraudulent trading app scam involves
+creating deceptive apps to trick investors,
+promising high returns with low risk to lure you
+into investing.
+Scammers try
+to contact
+victims
+through social
+media and
+establish trust.
+After gaining
+trust, scammers
+offer a fake
+trading app as a
+profitable
+investment.
+The app falsely
+shows rising
+investments,
+misleading
+victims into
+investing more.
+impose hidden
+fees when
+victims withdraw
+funds, hindering
+their recovery
+efforts.
+Ensure your broker is SEBI-
+registered. Verify on SEBI’s
+official website.
+Use the official app or
+website of a registered
+broker for fund transfers.
+Some influencers may
+promote fake investments.
+Research before trusting
+their advice.
+Avoid transferring money to
+personal accounts; always
+use the official app or
+web
+
+[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to
+
+[sebi-f7196f25#0002] BEWARE OF Fake Trading App Scams!: nvestors with promises of high returns and "" "" access through fake trading apps and social
+media groups
+exclusive
+Stages of the Scam: Remember:
+Invest Wisely,
+Don't Fall for Get
+Unverified app links or apk files (download
+only from official app stores!
+Payments to third-party accounts
+(legitimate platforms don't do this
+Unrealistic promises (guaranteed returns in
+the securities market are a scam!)
+V erify platform legitimacy (check on
+Exchanges website or SEBI Investor website
+under Registered Mobile T rading Apps Section
+Be skeptical of investment advice / Stock tips
+on social medi
+Report any suspicious activity to cyber cell,
+I4C helpline 1930
+(https://investor.sebi.gov.in/Investor-
+support.html
+https://cybercrime.gov.in/ ( )
+Social Media Hook:
+Attractive ads on
+WhatsApp/T elegram
+promis",1,,
+q087,"RBI के नाम पर मुझे ईमेल आया है जिसमें मेरा बैंक अकाउंट की डिटेल मांगी गई है, मुझे क्या करना चाहिए?",1. धोखाधड़ी की तुरंत रिपोर्ट करें: राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930 पर कॉल करें / cybercrime.gov.in पर शिकायत दर्ज करें. ['pressinf-0aa4344f#0009'],"[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista",1,,
+q082,I noticed an unauthorized debit in my bank account. How quickly do I need to inform the bank to avoid losing my money?,"1. A dedicated cybercrime helpline number 1930 provides immediate assistance to victims of online financial frauds by facilitating prompt reporting and, where possible, free ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista",1,,
+q013,"I got a message on WhatsApp saying I can earn sure profits from a trading app, and I'm asked to send money to a different bank account. What should I do?","1. Ensure your broker is SEBI-registered and verify on SEBI's official website. ['certin-00209aa3#0042']
+2. Avoid transferring money to personal accounts; always use the official app or website of a registered broker. ['certin-00209aa3#0042']
+3. Report any suspicious activity to cyber cell, I4C helpline 1930 or through the official portal at cybercrime.gov.in. ['sebi-f7196f25#0002']","[certin-00209aa3#0042] Digital Safety Compass Handbook (Safer Internet Day 2025): ital Safety
+The fraudulent trading app scam involves
+creating deceptive apps to trick investors,
+promising high returns with low risk to lure you
+into investing.
+Scammers try
+to contact
+victims
+through social
+media and
+establish trust.
+After gaining
+trust, scammers
+offer a fake
+trading app as a
+profitable
+investment.
+The app falsely
+shows rising
+investments,
+misleading
+victims into
+investing more.
+impose hidden
+fees when
+victims withdraw
+funds, hindering
+their recovery
+efforts.
+Ensure your broker is SEBI-
+registered. Verify on SEBI’s
+official website.
+Use the official app or
+website of a registered
+broker for fund transfers.
+Some influencers may
+promote fake investments.
+Research before trusting
+their advice.
+Avoid transferring money to
+personal accounts; always
+use the official app or
+web
+
+[sebi-f7196f25#0002] BEWARE OF Fake Trading App Scams!: nvestors with promises of high returns and "" "" access through fake trading apps and social
+media groups
+exclusive
+Stages of the Scam: Remember:
+Invest Wisely,
+Don't Fall for Get
+Unverified app links or apk files (download
+only from official app stores!
+Payments to third-party accounts
+(legitimate platforms don't do this
+Unrealistic promises (guaranteed returns in
+the securities market are a scam!)
+V erify platform legitimacy (check on
+Exchanges website or SEBI Investor website
+under Registered Mobile T rading Apps Section
+Be skeptical of investment advice / Stock tips
+on social medi
+Report any suspicious activity to cyber cell,
+I4C helpline 1930
+(https://investor.sebi.gov.in/Investor-
+support.html
+https://cybercrime.gov.in/ ( )
+Social Media Hook:
+Attractive ads on
+WhatsApp/T elegram
+promis",1,,
+q042,கைமுகை KYC மோசடி ஏற்பட்டபோது என்ன செய்ய வேண்டும்?,"1. உங்கள் வங்கியை உடனடியாகத் தொடர்பு கொண்டு தகவல் தெரிவிக்கவும், மேலும் வங்கியில் ஒப்புதலைப் பெறவும். ['rbi-106bf499#0000']
+2. சைபர் செல் அல்லது I4C உதவி எண் 1930 இல் சந்தேகத்திற்கிடமான எந்தவொரு செயலையும் புகாரளிக்கவும். ['sebi-f7196f25#0003']
+3. தேசிய சைபர் கிரைம் அறிக்கையிடல் போர்ட்டலில் (www.cybercrime.gov.in) புகாரைப் பதிவு செய்யவும். ['pressinf-0aa4344f#0009']
+4. கணக்கு உள்நுழைவு சான்றுகள், அட்டை தகவல், PIN-கள், கடவுச்சொற்கள் மற்றும் OTP-களை யாருடனும் பகிர வேண்டாம். ['rbi-6e639779#0001']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to
+
+[rbi-6e639779#0001] RBI cautions against frauds in the name of KYC updation: RBI Master Direction on KYC dated February 25, 2016 , as amended from time to time. Don’ts Do not share account login credentials, card information, PINs, passwords, OTPs with anyone. Do not share KYC documents or copies of KYC documents with unknown or unidentified individuals or organizations. Do not share any sensitive data/ information through unverified/unauthorized websites or applications. Do not click on suspicious or unverified links received in mobile or email. (Yogesh Dayal) Chief General Manager Press Release: 2023-2024/1794
+The Reserve Bank had cautioned members of public against frauds in the name of KYC updation vide its Press Release dated September 13, 2021 . In the wake of continuing incidents/ reports of customers falling prey to frauds being perpetrated in the name of K
+
+[sebi-f7196f25#0003] BEWARE OF Fake Trading App Scams!: nt advice / Stock tips
+on social medi
+Report any suspicious activity to cyber cell,
+I4C helpline 1930
+(https://investor.sebi.gov.in/Investor-
+support.html
+https://cybercrime.gov.in/ ( )
+Social Media Hook:
+Attractive ads on
+WhatsApp/T elegram
+promising high returns.
+2T rust Building: Fake
+""experts"" share analysis,
+successful track records,
+screenshots, and initial
+successful tips
+3Fake T rading App
+download fake trading
+app
+4Fake Profits: The app
+shows profits, encouraging
+further investment.
+5Pressure to Increase",1,,
+q074,"मुझे एक कॉल आई कि मेरा KYC अपडेट करना है और मुझे एक लिंक पर क्लिक करना है, अन्यथा मेरा पैसा कट जाएगा। मुझे क्या करना चाहिए?","1. किसी के साथ भी अपने खाते की लॉगिन जानकारी, कार्ड की जानकारी, पिन, पासवर्ड या ओटीपी साझा न करें। ['rbi-6e639779#0001']
+2. मोबाइल या ईमेल पर प्राप्त संदिग्ध या अनवेरिफाइड लिंक पर क्लिक न करें। ['rbi-6e639779#0001']
+3. धोखाधड़ी की तुरंत रिपोर्ट करें: राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930 पर कॉल करें / cybercrime.gov.in पर शिकायत दर्ज करें. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-6e639779#0001] RBI cautions against frauds in the name of KYC updation: RBI Master Direction on KYC dated February 25, 2016 , as amended from time to time. Don’ts Do not share account login credentials, card information, PINs, passwords, OTPs with anyone. Do not share KYC documents or copies of KYC documents with unknown or unidentified individuals or organizations. Do not share any sensitive data/ information through unverified/unauthorized websites or applications. Do not click on suspicious or unverified links received in mobile or email. (Yogesh Dayal) Chief General Manager Press Release: 2023-2024/1794
+The Reserve Bank had cautioned members of public against frauds in the name of KYC updation vide its Press Release dated September 13, 2021 . In the wake of continuing incidents/ reports of customers falling prey to frauds being perpetrated in the name of K",1,,
+q022,என் ব্যாங்க் கணக்கில் எல்லாமல் பணி கழித்தது. என்னை ரபர்ட் செய்ய எப்படி? என்னை எந்த வரை பாதிப்படை இல்லை?,"1. உங்கள் வங்கி கணக்கில் மோசடியான பரிவர்த்தனை நடந்தால், உங்கள் இழப்பைக் கட்டுப்படுத்த உடனடியாக உங்கள் banc-ஐத் தொடர்புகொள்ளுங்கள். ['rbi-106bf499#0000']
+2. வங்கியைத் தொடர்பொண்டு அறிவிக்கும் போது, உங்களுக்கான ஒப்புதலை (acknowledgement) பெற மறக்காதீர்கள். ['rbi-106bf499#0000']
+3. ஆன்லைன் நிதி மோசடிகளால் பாதிக்கப்பட்டவர்களுக்கு உடனடி உதவி வழங்கவும், துரிதமான புகாரளிப்பை உறுதிப்படுத்தவும் 1930 என்ற பிரத்யேக சைபர் கிரேம் உதவி எண் உள்ளது. ['pressinf-0aa4344f#0009']
+4. www.cybercrime.gov.in என்ற தேசிய சைபர் கிரேம் புகார் இணையதளத்தைப் பயன்படுத்தி குடிமக்கள் பல்வேறு சைபர் கிரேம் குற்றங்கள் குறித்து புகாரளிக்கலாம். ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to",1,,
+q004,"என் பங்கேற்பு கணக்கில் தவறு கேட்டோர்'appel செய்தார், அப்பில் அப்க் டவுன்லோட் செய்ய வேண்டியதாக கேட்டார்கள். என்ன செய்ய வேண்டும்?","1. அதிகாரப்பூர்வ ஆப் ஸ்டோர்களில் இருந்து மட்டுமே பதிவிறக்கம் செய்ய வேண்டும்; சரிபார்க்கப்படாத ஆப் இணைப்புகள் அல்லது ஏபிகே கோப்புகளைத் தவிர்க்கவும். ['sebi-f7196f25#0002']
+2. மூன்றாம் தரப்பு கணக்குகளுக்கு பணம் செலுத்துவதைத் தவிர்க்கவும். ['sebi-f7196f25#0002']
+3. சந்தேகத்திற்கிடமான எந்தவொரு செயலையும் சைபர் செல் அல்லது I4C உதவி எண் 1930 இல் தெரிவிக்கவும். ['sebi-f7196f25#0002']","[sebi-f7196f25#0002] BEWARE OF Fake Trading App Scams!: nvestors with promises of high returns and "" "" access through fake trading apps and social
+media groups
+exclusive
+Stages of the Scam: Remember:
+Invest Wisely,
+Don't Fall for Get
+Unverified app links or apk files (download
+only from official app stores!
+Payments to third-party accounts
+(legitimate platforms don't do this
+Unrealistic promises (guaranteed returns in
+the securities market are a scam!)
+V erify platform legitimacy (check on
+Exchanges website or SEBI Investor website
+under Registered Mobile T rading Apps Section
+Be skeptical of investment advice / Stock tips
+on social medi
+Report any suspicious activity to cyber cell,
+I4C helpline 1930
+(https://investor.sebi.gov.in/Investor-
+support.html
+https://cybercrime.gov.in/ ( )
+Social Media Hook:
+Attractive ads on
+WhatsApp/T elegram
+promis",1,,
+q053,"I took a loan from a digital app, but I don't know which bank or financial company actually provided it. The app is harassing me and I don't know where to report it. What should I do?","1. Any suspicious loan app, whether on any app store or received through SMS or social media link, should be reported to law enforcement agencies. ['rbi-f41a357c#0122']
+2. Avoid downloading any apps received as links over SMS or social media channels. ['rbi-f41a357c#0122']
+3. Notify your bank immediately if a fraudulent transaction has occurred in your bank account, and remember to take an acknowledgement from your bank. ['rbi-106bf499#0000']
+4. For immediate assistance and prompt reporting of online financial frauds, call the dedicated cybercrime helpline number 1930. ['pressinf-0aa4344f#0009']
+5. Report complaints relating to cybercrime on the National Cyber Crime Reporting Portal at cybercrime.gov.in. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to
+
+[rbi-f41a357c#0122] Financial Awareness Messages (FAME) booklet, RBI: r the app is
+associated/ has outsourcing arrangement with an RBI regulated bank/
+NBFC by logging onto their (bank/NBFC) website. Further, you should
+avoid downloading any apps received as links over SMS or social media
+channels.
+l Reporting of Suspicious Apps
+Any suspicious loan app, whether on any app store or received
+through SMS/ social media link should be reported to law
+enforcement agencies.
+l Understanding the financial impact of loan
+Before taking a digital loan, you must carefully assess the total cost
+of the loan in the form of Annual Percentage Rate and other related
+terms and conditions displayed in the Key Fact Statement.
+l Read loan related documents carefully
+Y ou should read various loan related documents like Key Fact
+Statement (KFS), sanction letter, privacy policies of l",1,,
+q010,I borrowed money from a loan app and now they're harassing me for more money than I owe. What should I do and how can I check if the app is real?,"1. Before using any digital lending app, check whether the app is associated or has an outsourcing arrangement with an RBI regulated bank or NBFC by logging onto their website [rbi-f41a357c#0121]. ['rbi-f41a357c#0121']
+2. Avoid downloading any apps received as links over SMS or social media channels [rbi-f41a357c#0121]. ['rbi-f41a357c#0121']
+3. Make sure the app has a Reserve Bank of India's mobile-only Non-Banking Financial Company license to give loans [certin-00209aa3#0040]. ['certin-00209aa3#0040']
+4. Any suspicious loan app, whether on any app store or received through SMS or social media link, should be reported to law enforcement agencies [rbi-f41a357c#0121]. ['rbi-f41a357c#0121']
+5. Report the fraud immediately: call the national cyber crime helpline 1930 / file a complaint at cybercrime.gov.in. ['pressinf-0aa4344f#0009']","[certin-00209aa3#0040] Digital Safety Compass Handbook (Safer Internet Day 2025): t credit checks.
+Carefully scrutinize interest rates and terms; if they seem too good to
+be true, they likely are.
+Make sure the app has a Reserve Bank of India's (RBI's)
+mobile-only Non-Banking Financial Company (NBFC) license to
+give loans.
+Fake loan app scams target individuals in financial need and distress.
+Scammers pose as legitimate lenders, offering quick loans with little or
+no paperwork.
+Scammers target
+vulnerable people via fake
+websites, ads, or emails.
+Once victims show interest,
+fraudsters ask for advance
+fees, or bank access and
+makes the victim to install
+malicious apps.
+Victims are lured into
+high-interest loans,
+making repayment
+nearly impossible.
+Scammers extort money
+by manipulating photos
+and threatening victims.
+CERT-In’s Digital Safety
+
+[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-f41a357c#0121] Financial Awareness Messages (FAME) booklet, RBI: engaged
+by REs, for extending any
+credit facilitation services,
+in conformity with extant
+outsourcing guidelines
+issued by the Reserve Bank.
+DLAs typically work by using
+technology to automate
+the loan application and
+disbursal process on behalf
+of banks and NBFCs. Y ou can
+apply for a loan through your
+smartphone, and the app
+will use digital tools to check
+your information and process
+the loan.
+Before using any digital lending app, you can check whether the app is
+associated/ has outsourcing arrangement with an RBI regulated bank/
+NBFC by logging onto their (bank/NBFC) website. Further, you should
+avoid downloading any apps received as links over SMS or social media
+channels.
+l Reporting of Suspicious Apps
+Any suspicious loan app, whether on any app store or received
+through SMS/ social ",1,,
+q014,"I got a message saying money was sent to my UPI account by mistake and I need to send it back. But when I entered my PIN, a larger amount was deducted from my account. Why is this happening?","1. A UPI collect request arrives for a much larger amount, disguised as the refund, and when you enter your UPI PIN thinking you are returning the money, that approves the larger payment. ['departme-e1719044#0013']
+2. Tell your bank at once, then call 1930 or report at cybercrime.gov.in so the case can be investigated. ['departme-e1719044#0016']","[departme-e1719044#0013] Beware of Jumped Deposit Alert scam (DoT): Just now
+Who sent
+this?
+A stranger sends a small
+amount – ₹10, ₹50 or more – to
+your bank account through
+UPI.
+Incoming call...
+Sent by
+mistake!
+Return it
+The caller claims the money
+was sent by mistake and
+urgently asks you to return it.
+₹50
+₹5,000
+from: refund.help@upi
+₹5,000
+It's a
+A UPI collect request arrives
+for a much larger amount,
+disguised as the ""refund"".
+Enter UPI PIN
+1 2 3
+4 5 6
+7 8 9
+Not needed
+to receive
+You enter your UPI PIN
+thinking you are returning the
+money. That approves the
+larger payment.
+
+[departme-e1719044#0016] Beware of Jumped Deposit Alert scam (DoT): 5,000
+from: refund.help@upi
+₹5,000
+It's a
+A UPI collect request arrives
+for a much larger amount,
+disguised as the ""refund"".
+Enter UPI PIN
+1 2 3
+4 5 6
+7 8 9
+Not needed
+to receive
+You enter your UPI PIN
+thinking you are returning the
+money. That approves the
+larger payment.
+A/c 1
+A/c 2
+A/c 3
+₹5,000
+Balance left
+₹120
+The fraudster keeps the
+difference and quickly moves
+it through multiple accounts.
+1930
+cybercrime.gov.in
+Act in the
+golden hour
+Tell your bank at once, then
+call 1930 or report at
+cybercrime.gov.in so the
+case can be investigated.
+Never share your bank details for DEPOSITING funds.
+Verify all requests before TRANSFERRING money.
+Always confirm the source of any deposit request through official channels before proceeding with any transaction.
+Key warning signs
+Unsolicited deposi",1,,
+q017,I got a message on WhatsApp about an app that claims I can earn quick money. What should I do if I think it's a scam?,"1. Report any suspicious activity to cyber cell, I4C helpline 1930. ['sebi-f7196f25#0002']
+2. Report complaints relating to various categories of cybercrime on the National Cyber Crime Reporting Portal (www.cybercrime.gov.in). ['pressinf-0aa4344f#0009']
+3. A dedicated cybercrime helpline number 1930 provides immediate assistance to victims of online financial frauds by facilitating prompt reporting. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[sebi-f7196f25#0002] BEWARE OF Fake Trading App Scams!: nvestors with promises of high returns and "" "" access through fake trading apps and social
+media groups
+exclusive
+Stages of the Scam: Remember:
+Invest Wisely,
+Don't Fall for Get
+Unverified app links or apk files (download
+only from official app stores!
+Payments to third-party accounts
+(legitimate platforms don't do this
+Unrealistic promises (guaranteed returns in
+the securities market are a scam!)
+V erify platform legitimacy (check on
+Exchanges website or SEBI Investor website
+under Registered Mobile T rading Apps Section
+Be skeptical of investment advice / Stock tips
+on social medi
+Report any suspicious activity to cyber cell,
+I4C helpline 1930
+(https://investor.sebi.gov.in/Investor-
+support.html
+https://cybercrime.gov.in/ ( )
+Social Media Hook:
+Attractive ads on
+WhatsApp/T elegram
+promis",1,,
+q041,"என் கணக்கு blocked ஆகவா? KYC அப்டேட் link भेजியர், என்ன செய்ய வேண்டும்?","1. கணக்கு விவரங்கள், லாகின் தகவல்கள், கார்டு தகவல், பின் எண்கள், பாஸ்வேர்டுகள் மற்றும் ஓடிபி எண்களை யாருடனும் பகிர வேண்டாம். ['rbi-6e639779#0001']
+2. தெரியாத அல்லது அடையாளம் தெரியாத நபர்கள் அல்லது நிறுவனங்களுக்கு கேஒய்சி ஆவணங்களையோ அல்லது அதன் நகல்களையோ பகிர வேண்டாம். ['rbi-6e639779#0001']
+3. சரிபார்க்கப்படாத அல்லது அங்கீகரிக்கப்படாத வலைத்தளங்கள் அல்லது செயலிகள் வழியாக எந்தவொரு ரகசிய தரவையும் அல்லது தகவலையும் பகிர வேண்டாம். ['rbi-6e639779#0001']
+4. மொபைல் அல்லது மின்னஞ்சல் வழியாக பெறப்பட்ட சந்தேகத்திற்கிடமான அல்லது சரிபார்க்கப்படாத இணைப்புகளை கிளிக் செய்ய வேண்டாம். ['rbi-6e639779#0001']
+5. மோசடியை உடனே புகார் செய்யுங்கள்: தேசிய சைபர் குற்ற உதவி எண் 1930-ஐ அழைக்கவும் / cybercrime.gov.in-இல் புகார் செய்யவும். ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-6e639779#0001] RBI cautions against frauds in the name of KYC updation: RBI Master Direction on KYC dated February 25, 2016 , as amended from time to time. Don’ts Do not share account login credentials, card information, PINs, passwords, OTPs with anyone. Do not share KYC documents or copies of KYC documents with unknown or unidentified individuals or organizations. Do not share any sensitive data/ information through unverified/unauthorized websites or applications. Do not click on suspicious or unverified links received in mobile or email. (Yogesh Dayal) Chief General Manager Press Release: 2023-2024/1794
+The Reserve Bank had cautioned members of public against frauds in the name of KYC updation vide its Press Release dated September 13, 2021 . In the wake of continuing incidents/ reports of customers falling prey to frauds being perpetrated in the name of K",1,,
+q061,"ஒரு அஞ்சரை உங்கள் UPI மூலம் ₹50 சென்று வரைச்சு. பின்னர் அவர் கேட்டு, 'தவறு சென்றது' என்கிறார். என்ன செய்ய வேண்டும்?",1. சைபர் ஹெல்ப்லைன் எண் 1930-ஐ அழைக்கவும் அல்லது cybercrime.gov.in என்ற இணையதளத்தில் புகாரைப் பதிவு செய்யவும் [departme-e1719044#0016]. ['departme-e1719044#0016'],"[departme-e1719044#0016] Beware of Jumped Deposit Alert scam (DoT): 5,000
+from: refund.help@upi
+₹5,000
+It's a
+A UPI collect request arrives
+for a much larger amount,
+disguised as the ""refund"".
+Enter UPI PIN
+1 2 3
+4 5 6
+7 8 9
+Not needed
+to receive
+You enter your UPI PIN
+thinking you are returning the
+money. That approves the
+larger payment.
+A/c 1
+A/c 2
+A/c 3
+₹5,000
+Balance left
+₹120
+The fraudster keeps the
+difference and quickly moves
+it through multiple accounts.
+1930
+cybercrime.gov.in
+Act in the
+golden hour
+Tell your bank at once, then
+call 1930 or report at
+cybercrime.gov.in so the
+case can be investigated.
+Never share your bank details for DEPOSITING funds.
+Verify all requests before TRANSFERRING money.
+Always confirm the source of any deposit request through official channels before proceeding with any transaction.
+Key warning signs
+Unsolicited deposi",1,,
+q075,"मुझे RBI के नाम की एक मेल मिली जिसमें मेरा बैंक अकाउंट डिटेल्स मांग रहा था। मुझे उस लिंक पर क्लिक नहीं करना था, लेकिन मुझे उसमें अपना व्यक्तिगत डेटा भी लिख दिया। अब मुझे क्या करना चाहिए?","1. इंटरनेट बैंकिंग खाता विवरण मांगने वाले मेल का जवाब न दें और फर्जी ईमेल से सावधान रहें। ['rbi-681e23bf#0001', 'rbi-aba6e909#0001']
+2. रिजर्व बैंक ऑफ इंडिया (RBI) के नाम से आने वाले ऐसे फर्जी ईमेल या संचार पर प्रतिक्रिया न दें। ['rbi-aba6e909#0001']
+3. ऐसी धोखाधड़ी की तुरंत स्थानीय पुलिस या साइबर क्राइम प्राधिकरण को सूचना दें। ['rbi-aba6e909#0001']
+4. धोखाधड़ी की तुरंत रिपोर्ट करें: राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930 पर कॉल करें / cybercrime.gov.in पर शिकायत दर्ज करें. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-681e23bf#0001] Do not respond to Mails asking for your Internet Banking Account Details : RBI Cautions Public: Advisory May 28, 2010 Do Not fall Prey to Fictitious Offers of Funds Transfer: RBI Advisory May 26, 2010 Remittance towards participation in lottery, money circulation schemes, other fictitious offers of cheap funds, etc. Jul 30, 2009 Beware of Fictitious Offers/Lottery Winnings/Cheap Fund Offers: RBI Dec 07, 2007 RBI cautions Public against Fictitious Offers of Remitting Cheap Funds from Abroad It has come to the notice of the Reserve Bank of India (RBI) that a fraudulent email has been sent and signed in its name as `Reserve Bank of India'. The mail has referred to provisions of Banking Regulation act, 1949 and Prevention of Money Laundering Rules, 2005 and informs bank account holders about the Reserve Bank setting up a new 24x7 Centralised Monitoring Centre to monitor financial transac
+
+[rbi-aba6e909#0001] RBI Cautions about Fictitious Emails: of public are advised to be careful and not get misled by fake websites with similar addresses beginning with ‘Reserve Bank’, ‘RBI’, etc., along with fake logos. Immediately inform the local police or cybercrime authority about such frauds. Members of public are advised not to respond to communication from such people/entities and not to fall prey to fraudulent emails in the name of RBI. Jose J. Kattoor Chief General Manager Press Release: 2018-2019/34 Related Press Releases/Notifications June 12, 2018 RBI cautions job aspirants on ‘Recruitment related communication received from sources other than the RBI website’ Feb 8, 2018 RBI Cautions about Fake Websites in its Name Apr 11, 2015 RBI cautions on 'All Bank Balance Enquiry' App Jan 01, 2015 RBI cautions Public against Multi Level Marketi",1,,
+q058,ஸ்கேம் தவிர்க்க என் கணக்கில் இருந்து டிஜிட்டல் பணி எப்படி நிறுத்தி பாதுகாக்கலாம்? மீண்டும் தொடர்க்க எப்படி?,"1. எண்டி ஒன்றின் புதிய சுழ்ழல் முறைகள் படி, வட்சில் பேண்கிங் அக்கெண்டில் உள்ள டிஜிட்சல் பேம்மெண்ட் கண்ட்ரோல்ஸ் மூலம் எந்த்த்ஓரு சுவிச் ஆன்/யாண்-எப் வசதியையும் பயன்படுத்தலாம். ['rbi-80a28d95#0012']
+2. அக்கெண்டில் உள்ள டிஜிட்சல் பேம்மெண்ட் கண்ட்ரோல்ஸ் மூலம் எந்த்த்ஓரு சுவிச் ஆன்/யாண்-எப் வசதியையும் பயன்படுத்தி டிஜிட்சல் பேம்மெண்ட் மோட்குகளை ஒண்/யாண் செய்யலாம். ['rbi-80a28d95#0012']
+3. கஸ்டம்ர்கள் மொபைல் யாப் ம்ல்லது ஹாட்லைன் மூலம் பெண்கிங் அக்கெண்ட்டைத் தொடர்பு கொண்டு டிஜிட்சல் பேண்கிங் அஞ்செஸ்-ஐ அண்சு செய்யலாம், மெல்லி இதனை பொரத்து பெண்க் ஆயிடண்டிபிகேஷன் செய்த பின்னே மீண்டும் மாற்றலாம். ['rbi-80a28d95#0030']
+4. மோசடியை உடனே புகார் செய்யுங்கள்: தேசிய சைபர் குற்ற உதவி எண் 1930-ஐ அழைக்கவும் / cybercrime.gov.in-இல் புகார் செய்யவும். ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-80a28d95#0012] Discussion Paper - Exploring safeguards in digital payments to curb frauds: option, which would allow customers to disable digital access in case they suspect unauthorised activity in their accounts. 4.2 Possible approach: 4.2.1 Transaction level controls Customers can be provided with digital payment controls which would consist of a ‘switch on/off’ facility for any digital payment mode as well as for setting limits for different transaction types at the account level. This would allow customers to control the debit transactions at the account level across any or all digital payment channels. It may be made accessible to the customer either through bank branch visits or through Internet banking, Mobile banking, Phone banking, Interactive Voice Response or any other authenticated bank interfaces. 4.2.2. Kill-switch Customers may also be provided with a single faci
+
+[rbi-80a28d95#0030] Discussion Paper - Exploring safeguards in digital payments to curb frauds: banking account via mobile app or hotline and, thereby, disable fund transfers, digital banking access, and payment functions. Such action can be reversed only after identity verification by the bank.
+Australia:
+Some banks have rolled out “digital padlock” or “safe block” option, which would allow customers to disable digital access in case they suspect unauthorised activity in their accounts. 4.2 Possible approach:
+4.2.1 Transaction level controls
+Customers can be provided with digital payment controls which would consist of a ‘switch on/off’ facility for any digital payment mode as well as for setting limits for different transaction types at the account level.
+This would allow customers to control the debit transactions at the account level across any or all digital payment channels. It",1,,
