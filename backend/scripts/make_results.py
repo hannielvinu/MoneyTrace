@@ -28,6 +28,21 @@ def rel(p):
     return "backend/" + p if p and not p.startswith("backend/") else p
 
 
+def _cost_row(load):
+    cost = _load(os.path.join(load["run_dir"], "cost.json"))
+    if cost and cost.get("avg_priced_cost_inr_per_request") is not None:
+        priced = ", ".join(f"`{m}` (${p['input_per_m']} in / ${p['output_per_m']} out per 1M)"
+                           for m, p in cost["priced_models_usd_per_1m"].items())
+        unpriced = "; ".join(f"`{m}`: {v['input_tokens']} in / {v['output_tokens']} out tokens per request, no published price"
+                             for m, v in cost["unpriced_tokens_per_request"].items())
+        return (f"| Avg cost per request (generation, **lower bound**) | **₹{cost['avg_priced_cost_inr_per_request']}** "
+                f"(${cost['avg_priced_cost_usd_per_request']}) for {priced}; prices checked {cost['prices_checked_on']}; "
+                f"USD→INR {cost['usd_to_inr']} ({cost['usd_to_inr_source']}). Not included: {unpriced or 'nothing'}; "
+                f"query embeddings. Source: `{rel(load['run_dir'])}/cost.json` (`scripts/cost_from_calls.py`) |")
+    return ("| Avg cost per request | **not measured**: no price configured for the models used "
+            "(set PRICE_* from the pricing page and run scripts/cost_from_calls.py) |")
+
+
 def main():
     ingest_logs = sorted(glob.glob(os.path.join(BACKEND, "results", "ingest", "ingest_*.json")))
     ingest = json.load(open(ingest_logs[-1], encoding="utf-8")) if ingest_logs else None
@@ -98,18 +113,16 @@ def main():
               f"| Agent status per request | {', '.join(f'{k}: {v}' for k, v in load.get('ai_status_counts', {}).items())} |",
               f"| Avg output tokens/sec (model wall time) | {load['avg_output_tokens_per_sec']} |",
               f"| Avg tokens per request (in / out) | {load['avg_input_tokens']} / {load['avg_output_tokens']} over {load['avg_model_calls']} model calls |",
-              (f"| Avg cost per request | ₹{load['avg_cost_inr_per_request']} |"
-               if all(isinstance(v, dict) and (v.get('input_per_m') or v.get('output_per_m'))
-                      for v in load['pricing']['prices_usd_per_1m'].values()) and load['pricing']['prices_usd_per_1m']
-               else "| Avg cost per request | **not measured**: development models on a free endpoint, no price configured "
-                    "(re-run with Gemini and PRICE_* set) |"),
+              _cost_row(load),
               f"| Models | {', '.join(load['models'])} |",
-              f"| Pricing used | prices {json.dumps(load['pricing']['prices_usd_per_1m'])} USD/1M tokens (checked {load['pricing']['checked_on']}); USD→INR {load['pricing']['usd_to_inr']} ({load['pricing']['usd_to_inr_source']}) |",
+              (None if _load(os.path.join(load["run_dir"], "cost.json")) else f"| Pricing used | prices {json.dumps(load['pricing']['prices_usd_per_1m'])} USD/1M tokens (checked {load['pricing']['checked_on']}); USD→INR {load['pricing']['usd_to_inr']} ({load['pricing']['usd_to_inr_source']}) |"),
               f"| Date | {load['date_utc']} |", f"| Command | `cd backend && {load['command']}` |",
               f"| Raw output | `{rel(load['run_dir'])}/requests.jsonl`, `summary.json`; all runs: `backend/results/load/README.md` |", ""]
         if "127.0.0.1" in load["base_url"] or "localhost" in load["base_url"]:
-            L += ["Caveat: run against a local server (not Cloud Run) with NVIDIA-hosted development models, which have no price "
-                  "in the table (cost ₹0) and are far slower than Gemini Flash. Re-run against the live Cloud Run URL with Gemini.", ""]
+            L += ["Caveat: run against a **local server** (not Cloud Run) on the **Gemini free tier** (15 requests/minute per "
+                  "model). Time-to-guidance and tokens/sec are dominated by waiting under that rate limit (model-call timing "
+                  "includes retry back-off), so they are not representative of a paid-tier or Cloud Run deployment. "
+                  "Re-run against the live Cloud Run URL for the resume numbers.", ""]
     else:
         L += ["Not run yet.", ""]
 
@@ -117,7 +130,10 @@ def main():
     L += ["## 4. Tracing", "",
           "OpenTelemetry spans for FastAPI, the pipeline (`moneytrace.pipeline`, `coordinator`, `guard`, `grounding_check`) and "
           "ADK's own agent / LLM / tool spans. Exporter `OTEL_EXPORTER=gcp` sends them to Cloud Trace in production."]
-    L += [f"Sample trace from a local run: `backend/results/traces/sample_trace.md`." if os.path.exists(traces) else "No sample trace saved yet.", ""]
+    g = os.path.join(BACKEND, "results", "traces", "sample_trace_gemini.md")
+    L += [f"Sample traces from local runs: `backend/results/traces/sample_trace_gemini.md` (Gemini) and "
+          f"`backend/results/traces/sample_trace.md` (NVIDIA dev models)." if os.path.exists(g) else
+          (f"Sample trace from a local run: `backend/results/traces/sample_trace.md`." if os.path.exists(traces) else "No sample trace saved yet."), ""]
 
     L += ["## 5. Existing classifier benchmark (re-run, unchanged)", ""]
     if clf:
@@ -137,7 +153,7 @@ def main():
     L += ["## 7. Deployment", "", "- Live URL: _not deployed yet_ (see `docs/HANNIEL_TODO.md` §C).",
           "- Sample Cloud Trace link: _after deployment_.", "- GitHub Actions run: _after the first pull request_.", ""]
 
-    open(os.path.join(ROOT, "RESULTS.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+    open(os.path.join(ROOT, "RESULTS.md"), "w", encoding="utf-8").write("\n".join(x for x in L if x is not None) + "\n")
     print("wrote RESULTS.md")
 
 

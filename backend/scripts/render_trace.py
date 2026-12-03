@@ -18,7 +18,7 @@ ids = {s["span_id"] for s in ts}
 for s in ts:
     children[s["parent_id"] if s["parent_id"] in ids else None].append(s)
 print(f"# Sample trace `{tid}`\n")
-print("Captured with `OTEL_EXPORTER=jsonl` from a local acceptance-test run (same spans go to Cloud Trace with "
+print("Captured with `OTEL_EXPORTER=jsonl` from a local run (spans file: see SPANS_FILE; the same spans go to Cloud Trace with "
       "`OTEL_EXPORTER=gcp`). Durations in ms; `http send/receive` sub-spans omitted.\n")
 print("```")
 

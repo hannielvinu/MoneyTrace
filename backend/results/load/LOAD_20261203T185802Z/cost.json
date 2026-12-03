@@ -1,0 +1,22 @@
+{
+  "run_dir": "results/load/LOAD_20261203T185802Z",
+  "requests_costed": 24,
+  "avg_priced_cost_usd_per_request": 0.004231,
+  "avg_priced_cost_inr_per_request": 0.3934,
+  "priced_models_usd_per_1m": {
+    "gemini-3.5-flash-lite": {
+      "input_per_m": 0.3,
+      "output_per_m": 2.5
+    }
+  },
+  "prices_checked_on": "2026-12-03 (aistudio.google.com/docs/pricing, paid tier Standard)",
+  "usd_to_inr": 92.97,
+  "usd_to_inr_source": "ECB reference rate 2026-12-03 via api.frankfurter.dev",
+  "unpriced_tokens_per_request": {
+    "gemini-flash-lite-latest": {
+      "input_tokens": 8312.9,
+      "output_tokens": 938.2
+    }
+  },
+  "note": "Generation cost only, from measured tokens. Unpriced models are excluded, not estimated. Query-embedding cost is excluded (the Gemini embedding API does not return token counts)."
+}

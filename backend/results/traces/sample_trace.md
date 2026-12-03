@@ -1,6 +1,6 @@
 # Sample trace `a6915c545b0e18a8c1ee061c51cefce6`
 
-Captured with `OTEL_EXPORTER=jsonl` from a local acceptance-test run (same spans go to Cloud Trace with `OTEL_EXPORTER=gcp`). Durations in ms; `http send/receive` sub-spans omitted.
+Captured with `OTEL_EXPORTER=jsonl` from a local run (spans file: see SPANS_FILE; the same spans go to Cloud Trace with `OTEL_EXPORTER=gcp`). Durations in ms; `http send/receive` sub-spans omitted.
 
 ```
 POST /api/portal/reports  [16 ms]
