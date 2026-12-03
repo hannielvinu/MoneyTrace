@@ -79,7 +79,7 @@ case "$step" in
       --service-account "$SA" --allow-unauthenticated \
       --min-instances 0 --max-instances 1 --cpu 1 --memory 1Gi --concurrency 40 --timeout 300 \
       --no-cpu-throttling \
-      --set-env-vars "GOOGLE_CLOUD_PROJECT=${PROJECT_ID},AGENT_ENGINE=adk,SESSION_BACKEND=firestore,OTEL_EXPORTER=gcp,LLM_PROVIDER=gemini,EMBEDDING_PROVIDER=gemini,EMBEDDING_MODEL=gemini-embedding-001,EMBEDDING_DIM=768,HELPDESK_MODE=1" \
+      --set-env-vars "GOOGLE_CLOUD_PROJECT=${PROJECT_ID},AGENT_ENGINE=adk,SESSION_BACKEND=firestore,OTEL_EXPORTER=gcp,LLM_PROVIDER=gemini,GEMINI_FAST_MODEL=${GEMINI_FAST_MODEL:-gemini-3.5-flash-lite},GEMINI_STRONG_MODEL=${GEMINI_STRONG_MODEL:-gemini-flash-lite-latest},GEMINI_JUDGE_MODEL=${GEMINI_JUDGE_MODEL:-gemini-flash-lite-latest},EMBEDDING_PROVIDER=gemini,EMBEDDING_MODEL=gemini-embedding-001,EMBEDDING_DIM=768,HELPDESK_MODE=1" \
       --set-secrets "$set_secrets"
     gcloud run services describe "$SERVICE" --region "$REGION" --project "$PROJECT_ID" --format='value(status.url)'
     ;;
