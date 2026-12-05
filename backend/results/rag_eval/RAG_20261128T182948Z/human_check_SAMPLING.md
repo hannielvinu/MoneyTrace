@@ -1,0 +1,1 @@
+human_check.csv was re-drawn (seed 20) from the 87 answers that produced cited guidance, because the original random sample contained answers that failed on the Gemini free-tier quota (those are 'not grounded' by definition and carry no information about judge agreement). Re-drawn before any human label was entered.

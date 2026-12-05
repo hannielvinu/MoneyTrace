@@ -1,7 +1,4 @@
 id,question,final_steps_with_citations,cited_passages,judge_fully_grounded,human_fully_grounded (1/0),human_notes
-q093,"व्हाट्सएप पर एक निवेश का लिंक आया है, कोई इन्फ्लुएंसर बता रहा है कि जल्दी पैसा डबल हो जाएगा। मैंने सोचा पहले ब्रोकर को SEBI रजिस्टर चेक करूं क्या? और कोई भी personal account में पैसा ट्रांसफर करना safe है क्या?",,,0,,
-q088,எனக்கு falsa KYC update செய்தி வந்தது. என்ன செய்ய வேண்டும்?,,,0,,
-q099,"எனது மோபைல் எண் பங்கரில் பதிவு இல்லை, எப்படி பதிவு செய்ய வேண்டும்?",,,0,,
 q020,"मैं एक डिजिटल लोन ऐप का इस्तेमाल कर रहा हूं, लेकिन ऐप ने मुझे यह नहीं बताया कि असल में लोन किस बैंक या NBFC ने दिया है। मुझे शिकायत करने का अधिकार है या नहीं?","1. आम जनता को चेतावनी दी जाती है कि वे ऐसे अनधिकृत डिजिटल ऋण देने वाले मंचों या मोबाइल ऐप के चक्कर में न आएं और ऑनलाइन या मोबाइल ऐप के माध्यम से ऋण देने वाली कंपनी या फर्म के पूर्ववृत्त (antecedents) को सत्यापित करें। ['rbi-8b80b369#0001']
 2. भोले-भाले उपभोक्ताओं को कभी भी केवाईसी (KYC) दस्तावेजों की प्रतियां अनधिकृत व्यक्तियों या प्लेटफॉर्मों को साझा नहीं करनी चाहिए। ['rbi-8b80b369#0001']
 3. किसी भी संदिग्ध ऋण ऐप की सूचना कानून प्रवर्तन एजेंसियों को दी जानी चाहिए, चाहे वह किसी भी ऐप स्टोर पर हो या एसएमएस या सोशल मीडिया लिंक के माध्यम से प्राप्त हुई हो। ['rbi-f41a357c#0122']
@@ -118,7 +115,7 @@ Social Media Hook:
 Attractive ads on
 WhatsApp/T elegram
 promis",1,,
-q087,"RBI के नाम पर मुझे ईमेल आया है जिसमें मेरा बैंक अकाउंट की डिटेल मांगी गई है, मुझे क्या करना चाहिए?",1. धोखाधड़ी की तुरंत रिपोर्ट करें: राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930 पर कॉल करें / cybercrime.gov.in पर शिकायत दर्ज करें. ['pressinf-0aa4344f#0009'],"[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+q098,சைப்ரோ மோசல்கள் எங்கே ரிபோர்ட் செய்ய வேண்டும்? எந்த தளம் அல்லது மெயில் பயன்படுத்த வேண்டும்?,"1. ஆன்லைன் நிதி மோசடிகளால் பாதிக்கப்படுவோருக்கு உடனடியாக உதவி வழங்கவும், துரிதமான புகாரளிப்பை எளிதாக்கவும் 1930 என்ற பிரத்யேக சைபர் கிரைம் உதவி எண் உள்ளது. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
 cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
 pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
 System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
@@ -604,3 +601,90 @@ Some banks have rolled out “digital padlock” or “safe block” option, whi
 4.2.1 Transaction level controls
 Customers can be provided with digital payment controls which would consist of a ‘switch on/off’ facility for any digital payment mode as well as for setting limits for different transaction types at the account level.
 This would allow customers to control the debit transactions at the account level across any or all digital payment channels. It",1,,
+q027,"I shared my bank OTP with a scammer and money was taken from my account. Do I have to pay back the full amount, or will the bank cover some of it?","1. When you notify the bank, remember to take acknowledgement from your bank. ['rbi-106bf499#0000', 'rbi-106bf499#0001']
+2. Report the fraud immediately: call the national cyber crime helpline 1930 / file a complaint at cybercrime.gov.in. ['pressinf-0aa4344f#0009']","[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to
+
+[rbi-106bf499#0001] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: transactions continue even after you have informed the bank, your bank will have to reimburse those amounts. If you delay the reporting, your loss will increase and it will be decided based on the RBI guidelines and the policy approved by your bank's board.
+Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the",1,,
+q026,"I got a message on WhatsApp from an investment app asking me to invest in securities, how can I check if it's genuine and SEBI-registered?","1. Exercise due diligence to verify the genuineness of social media handles of SEBI registered entities while accessing them. ['sebi-2d45d6ac#0001']
+2. While investing in securities market, investors are advised to deal with only SEBI registered intermediaries and authentic trading apps. ['sebi-2d45d6ac#0001']
+3. Verify the registration status and trading apps of SEBI registered intermediaries on the official web links: Registered intermediaries: https://www.sebi.gov.in/intermediaries.html and Trading Apps: https://investor.sebi.gov.in/Investor-support.html. ['sebi-2d45d6ac#0001']
+4. Ensure your broker is SEBI-registered by verifying on SEBI's official website. ['certin-00209aa3#0043']
+5. Report the fraud immediately: call the national cyber crime helpline 1930 / file a complaint at cybercrime.gov.in. ['pressinf-0aa4344f#0009']","[certin-00209aa3#0043] Digital Safety Compass Handbook (Safer Internet Day 2025): ering
+their recovery
+efforts.
+Ensure your broker is SEBI-
+registered. Verify on SEBI’s
+official website.
+Use the official app or
+website of a registered
+broker for fund transfers.
+Some influencers may
+promote fake investments.
+Research before trusting
+their advice.
+Avoid transferring money to
+personal accounts; always
+use the official app or
+website of a registered
+broker.
+CERT-In’s Digital Safety
+Check CERT-In's latest
+advisories at:
+https://www.cert-
+in.org.in/s2cMainServlet?
+pageid=PUBADVLIST
+Check CERT-In's latest
+vulnerabilities notes at:
+https://www.cert-
+in.org.in/s2cMainServle
+t?pageid=VLNLIST
+Guidelines for Secure Application Design, Development,
+Implementation & Operations:
+https://www.cert-in.org.in/PDF/
+Application_Security_Guidelines.pdf
+Awareness Booklets:
+https://www.cert-in
+
+[pressinf-0aa4344f#0009] Curbing Cyber Frauds in Digital India: yber defences, the Union Budget 2025 has allocate d ₹782 crore for
+cybersecurity projects. This significant move highlights government’s heightened focus on cyber threats that
+pose risk to the national security.19 Through the Citizen Financial Cyber Fraud Reporting and Management
+System (CFCFRMS), financial institutions have been able to save more than ₹5,489 crore in over 17.82 lakh
+complaints.20
+To strengthen citizen participation in the fight against cybercrime, the Government has operationalised the
+National Cyber Crime Reporting Portal (www.cybercrime.gov.in). The portal enables citizens to report
+complaints relating to various categories of cybercrime, with a special focus on offences targeting women and
+children. A dedicated cybercrime helpline number 1930 provides immediate assista
+
+[sebi-2d45d6ac#0001] Caution to public against Fraudulent / Manipulative activities on Social Media: due diligence to
+verify the genuineness of social media handles of SEBI registere d entities while
+accessing them.
+Further, while investing in securities market, investors are advised to deal with only
+SEBI registered intermediaries and authentic trading apps. The details of the
+registration status and trading apps of the SEBI registered intermediaries can be
+verified on the following web links: • Registered intermediaries: https://www.sebi.gov.in/intermediaries.html
+• Trading Apps: https://investor.sebi.gov.in/Investor-support.html
+It may also be noted that SEBI has advised all intermediaries to use the ‘1600’ phone
+number series exclusively for service and transactional voice calls to their existing
+customers. Accordingly, Investors should note the new ’1600’ phone numbering
+series to ea",1,,
+q081,How many days does the bank have to refund my money after I report an unauthorized transaction?,"1. On being notified by the customer, the bank shall credit the amount involved in the unauthorised electronic transaction to the customer's account within 10 working days from the date of such notification. ['rbi-d1477697#0011']
+2. The bank has to resolve your complaint within 90 days from the date of receipt. ['rbi-106bf499#0000']
+3. Report immediately on the 1930 cyber-fraud helpline or at cybercrime.gov.in, and contact your bank's official helpline to block the account or card. []","[rbi-106bf499#0000] SMS on Customer Liability in Unauthorised Electronic Banking Transactions: Home >> Customer Liability in Unauthorised Electronic Banking Transactions >> SMS SMS on Customer Liability in Unauthorised Electronic Banking Transactions Fraudulent transaction in your bank account? Limit your loss. Notify your bank immediately. For more details, give a missed call on 14440. IVRS on Customer Liability in Unauthorised Electronic Banking Transactions If someone has fraudulently withdrawn money from your bank account, inform your bank immediately. When you notify the bank, remember to take acknowledgement from your bank. The bank has to resolve your complaint within 90 days from the date of receipt. If the transaction has happened because of your negligence, that is, because of your sharing your password, PIN, OTP , etc., you will have to bear the loss till you report it to
+
+[rbi-d1477697#0011] Customer Protection – Limiting Liability of Customers in Unauthorised Electronic Banking Transactions: 7 working days
+The transaction value or the amount mentioned in Table 1 , whichever is lower
+Beyond 7 working days
+As per bank’s Board approved policy
+The number of working days mentioned in Table 2 shall be counted as per the working schedule of the home branch of the customer excluding the date of receiving the communication.
+Reversal Timeline for Zero Liability/ Limited Liability of customer 9. On being notified by the customer, the bank shall credit (shadow reversal) the amount involved in the unauthorised electronic transaction to the customer’s account within 10 working days from the date of such notification by the customer (without waiting for settlement of insurance claim, if any). Banks may also at their discretion decide to waive off any customer liability in case of unauthorise",0,,

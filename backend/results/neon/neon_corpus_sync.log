@@ -1,0 +1,106 @@
+Sat Dec  5 20:01:18 UTC 2026
+$ python scripts/neon_sync_corpus.py   # local Gemini corpus -> Neon production branch over HTTPS
+[1/49]   34 chunks  Cyber Security Awareness Booklet for Digital Nagriks and Dig
+[2/49]    5 chunks  BEWARE OF Fake Trading App Scams!
+[3/49]    4 chunks  RBI cautions against Fraudulent Activities in its name
+[4/49]    5 chunks  CONSUMER EDUCATION AND PROTECTION
+[5/49]   10 chunks  Loans Sourced by Banks and NBFCs over Digital Lending Platfo
+[6/49]    6 chunks  Do Not give Details of Your Bank Account or Credit/Debit Car
+[7/49]   21 chunks  Beware of Jumped Deposit Alert scam (DoT)
+[8/49]    2 chunks  Sanchar Saathi Suspected Fraud Communication Reporting
+[9/49]   21 chunks  Curbing Cyber Frauds in Digital India
+[10/49]   58 chunks  Digital Safety Compass Handbook (Safer Internet Day 2025)
+[11/49]   41 chunks  Escalation of AI-Driven Attacks on BFSI Entities by Threat A
+[12/49]    5 chunks  Threat Actors Exploiting Payment and Disbursement APIs for U
+[13/49]   23 chunks  CERT-In Safe Internet-Best Practices Book
+[14/49]    3 chunks  Steps taken by Income Tax Department for safeguarding taxpay
+[15/49]    2 chunks  SMS on Customer Liability in Unauthorised Electronic Banking
+[16/49]    2 chunks  RBI Cautions against unauthorised Digital Lending Platforms/
+[17/49]    5 chunks  Consumer Awareness - Cyber Threats and Frauds
+[18/49]    3 chunks  BE(A)WARE – A Booklet on Modus Operandi of Financial Frauds
+[19/49]    3 chunks  RBI cautions against frauds in the name of KYC updation
+[20/49]   61 chunks  Master Directions on Frauds – Classification and Reporting b
+[21/49]   55 chunks  Master Directions on Cyber Resilience and Digital Payment Se
+[22/49]   44 chunks  Master Direction on Digital Payment Security Controls
+[23/49]    4 chunks  Unified Payments Interface (UPI) access for Prepaid Payment 
+[24/49]   10 chunks  Reserve Bank of India (Authentication mechanisms for digital
+[25/49]   52 chunks  Reserve Bank of India (Payments Banks – Digital Payment Secu
+[26/49]   33 chunks  Discussion Paper - Exploring safeguards in digital payments 
+[27/49]   21 chunks  FAQs on Master Direction on KYC
+[28/49]    7 chunks  Card Transactions
+[29/49]   14 chunks  Cyber Security Framework in Banks
+[30/49]   26 chunks  Master Circular – Mobile Banking transactions in India – Ope
+[31/49]   16 chunks  Customer Protection – Limiting Liability of Customers in Una
+[32/49]   17 chunks  Customer Protection - Limiting Liability of Customers of Co-
+[33/49]    2 chunks  Increasing Instances of Payment Frauds – Enhancing Public Aw
+[34/49]    3 chunks  RBI cautions Public Not to respond to Phishing Mail sent in 
+[35/49]    3 chunks  Do not respond to Mails asking for your Internet Banking Acc
+[36/49]    5 chunks  RBI cautions Public Once Again against Fictitious Offers
+[37/49]    4 chunks  Complain to Local Police/Cyber Crime Authorities against Fic
+[38/49]    3 chunks  RBI Cautions about Fake Websites in its Name
+[39/49]    4 chunks  RBI Cautions about Fictitious Emails
+[40/49]  129 chunks  Financial Awareness Messages (FAME) booklet, RBI
+[41/49]   40 chunks  Frauds – Classification and Reporting
+[42/49]    6 chunks  Internet Banking - Security Features:
+[43/49]   21 chunks  Prevention of financial frauds perpetrated using voice calls
+[44/49]    7 chunks  Citizens’ Money Saved before It Is Lost: Financial
+[45/49]    6 chunks  Sanchar Saathi portal crosses 30 crore visits as citizens
+[46/49]    3 chunks  Sanchar Saathi Unsolicited Commercial Communication Reportin
+[47/49]    2 chunks  Caution to public against Fraudulent / Manipulative activiti
+[48/49]    1 chunks  Caution to Investors on Stock Market Scams through Social Me
+[49/49]  254 chunks  Reserve Bank of India (Commercial Banks - Responsible Busine
+{
+  "documents": "49",
+  "chunks": "1106",
+  "rag_meta": [
+    {
+      "key": "embedding_dim",
+      "value": "768"
+    },
+    {
+      "key": "embedding_model",
+      "value": "gemini-embedding-001"
+    },
+    {
+      "key": "embedding_provider",
+      "value": "gemini"
+    },
+    {
+      "key": "last_ingest_at",
+      "value": "2026-11-28T17:54:50.459754+00:00"
+    }
+  ],
+  "query": "someone asked me to enter my UPI PIN to receive money",
+  "vector_top3": [
+    {
+      "doc_id": "departme-e1719044",
+      "title": "Beware of Jumped Deposit Alert scam (DoT)",
+      "score": "0.7422"
+    },
+    {
+      "doc_id": "departme-e1719044",
+      "title": "Beware of Jumped Deposit Alert scam (DoT)",
+      "score": "0.7310"
+    },
+    {
+      "doc_id": "departme-e1719044",
+      "title": "Beware of Jumped Deposit Alert scam (DoT)",
+      "score": "0.7301"
+    }
+  ],
+  "fulltext_top3": [
+    {
+      "doc_id": "rbi-843271d7",
+      "title": "Consumer Awareness - Cyber Threats and Frauds"
+    },
+    {
+      "doc_id": "rbi-843271d7",
+      "title": "Consumer Awareness - Cyber Threats and Frauds"
+    },
+    {
+      "doc_id": "rbi-843271d7",
+      "title": "Consumer Awareness - Cyber Threats and Frauds"
+    }
+  ],
+  "seconds": 59.6
+}
